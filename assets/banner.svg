@@ -1,25 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Animated minimal black and gold anime-inspired developer banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Animated minimal black and gold coding developer banner: hii , i am sam">
   <defs>
     <style>
       @keyframes twinkle {
         0%, 100% { opacity: 0.15; }
         50% { opacity: 1; }
       }
-      @keyframes moonPulse {
-        0%, 100% { opacity: 0.55; transform: scale(0.96); }
-        50% { opacity: 1; transform: scale(1.06); }
-      }
-      @keyframes spinSlow {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
       @keyframes floatCode {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-7px); }
-      }
-      @keyframes coatSway {
-        0%, 100% { transform: rotate(0deg); }
-        50% { transform: rotate(-3.5deg); }
+        0%, 100% { transform: translateY(0px); opacity: 0.65; }
+        50% { transform: translateY(-8px); opacity: 1; }
       }
       @keyframes shoot {
         0% { transform: translate(-120px, -45px); opacity: 0; }
@@ -27,9 +15,13 @@
         22% { transform: translate(260px, 105px); opacity: 0; }
         100% { transform: translate(260px, 105px); opacity: 0; }
       }
-      @keyframes terminalBlink {
-        0%, 100% { opacity: 0.3; }
-        50% { opacity: 1; }
+      @keyframes screenPulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
       }
       @keyframes horizonSweep {
         0% { transform: translateX(-400px); opacity: 0; }
@@ -37,18 +29,31 @@
         80% { opacity: 0.9; }
         100% { transform: translateX(1200px); opacity: 0; }
       }
+      @keyframes typingHand {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-1.8px); }
+      }
 
       .star-a { animation: twinkle 3.0s ease-in-out infinite; }
       .star-b { animation: twinkle 3.8s ease-in-out 0.8s infinite; }
       .star-c { animation: twinkle 2.6s ease-in-out 1.5s infinite; }
       .star-d { animation: twinkle 4.2s ease-in-out 2.1s infinite; }
-      .moon-glow { transform-origin: 340px 145px; animation: moonPulse 4.5s ease-in-out infinite; }
-      .orbit-ring { transform-origin: 340px 145px; animation: spinSlow 45s linear infinite; }
       .meteor { animation: shoot 4.5s ease-out infinite; }
-      .code-float { animation: floatCode 3.6s ease-in-out infinite; }
-      .coat-tail { transform-origin: 122px 110px; animation: coatSway 3.8s ease-in-out infinite; }
-      .term-glow { animation: terminalBlink 2.2s ease-in-out infinite; }
+      .code-float-1 { animation: floatCode 3.4s ease-in-out infinite; }
+      .code-float-2 { animation: floatCode 4.1s ease-in-out 0.9s infinite; }
+      .screen-glow { animation: screenPulse 2.6s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1.1s step-end infinite; }
       .sweep { animation: horizonSweep 5.5s linear infinite; }
+      .hand-type { animation: typingHand 0.45s ease-in-out infinite; }
+      .banner-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+        font-weight: 600;
+        letter-spacing: 1.5px;
+      }
+      .banner-sub {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        letter-spacing: 3px;
+      }
     </style>
 
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -57,9 +62,9 @@
       <stop offset="100%" stop-color="#131118"/>
     </linearGradient>
 
-    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.34"/>
-      <stop offset="45%" stop-color="#D4AF37" stop-opacity="0.12"/>
+    <radialGradient id="screenAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
     </radialGradient>
 
@@ -77,10 +82,10 @@
       <stop offset="100%" stop-color="#F3E5AB" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#F7E7B4"/>
-      <stop offset="55%" stop-color="#D4AF37"/>
-      <stop offset="100%" stop-color="#9A7820"/>
+      <stop offset="60%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#F3E5AB"/>
     </linearGradient>
 
     <linearGradient id="mistGrad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -97,19 +102,17 @@
   <!-- Base Obsidian Sky -->
   <rect width="1200" height="340" rx="12" fill="url(#skyGrad)"/>
 
-  <!-- Subtle Geometric Grid & Rotating Celestial Ring -->
-  <g stroke="#D4AF37" stroke-opacity="0.08" stroke-width="1">
+  <!-- Subtle Geometric Grid -->
+  <g stroke="#D4AF37" stroke-opacity="0.06" stroke-width="1">
     <line x1="0" y1="250" x2="1200" y2="250"/>
     <line x1="220" y1="0" x2="220" y2="340"/>
     <line x1="980" y1="0" x2="980" y2="340"/>
-    <circle cx="340" cy="145" r="140" fill="none"/>
-    <circle class="orbit-ring" cx="340" cy="145" r="185" fill="none" stroke-dasharray="6 10" stroke-opacity="0.16"/>
   </g>
 
   <!-- Shooting Star -->
   <g class="meteor">
-    <line x1="650" y1="32" x2="760" y2="76" stroke="url(#meteorGrad)" stroke-width="1.8" stroke-linecap="round"/>
-    <circle cx="760" cy="76" r="2" fill="#F3E5AB"/>
+    <line x1="580" y1="30" x2="690" y2="74" stroke="url(#meteorGrad)" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="690" cy="74" r="2" fill="#F3E5AB"/>
   </g>
 
   <!-- Twinkling Stars -->
@@ -128,14 +131,9 @@
 
     <!-- Four-point anime star sparkles -->
     <path class="star-c" d="M512 42 L514 48 L520 50 L514 52 L512 58 L510 52 L504 50 L510 48 Z"/>
-    <path class="star-b" d="M140 165 L141.5 169.5 L146 171 L141.5 172.5 L140 177 L138.5 172.5 L134 171 L138.5 169.5 Z"/>
+    <path class="star-b" d="M370 95 L371.5 99.5 L376 101 L371.5 102.5 L370 107 L368.5 102.5 L364 101 L368.5 99.5 Z"/>
     <path class="star-a" d="M1018 135 L1019.5 139.5 L1024 141 L1019.5 142.5 L1018 147 L1016.5 142.5 L1012 141 L1016.5 139.5 Z"/>
   </g>
-
-  <!-- Luminous Gold Moon with Breathing Glow -->
-  <circle class="moon-glow" cx="340" cy="145" r="135" fill="url(#moonGlow)"/>
-  <circle cx="340" cy="145" r="56" fill="url(#moonGrad)"/>
-  <circle cx="358" cy="136" r="50" fill="#07070A"/>
 
   <!-- Subtle Horizon Mist -->
   <rect x="0" y="210" width="1200" height="80" fill="url(#mistGrad)"/>
@@ -170,52 +168,72 @@
     <rect class="star-a" x="1138" y="206" width="5" height="2"/>
   </g>
 
-  <!-- Minimalist Anime Rooftop / Balcony Foreground -->
+  <!-- Left Side Greeting Text: "hii , i am sam" -->
+  <g transform="translate(96, 152)">
+    <text class="banner-text" x="0" y="0" font-size="44" fill="url(#textGrad)">hii , i am sam</text>
+    <rect class="cursor" x="392" y="-34" width="3.5" height="40" rx="1.5" fill="#F3E5AB"/>
+    <line x1="0" y1="20" x2="260" y2="20" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text class="banner-sub" x="0" y="42" font-size="11.5" fill="#A89F81">FULL STACK &amp; MOBILE DEVELOPER</text>
+  </g>
+
+  <!-- Minimalist Foreground Floor & Horizon Shimmer -->
   <rect x="0" y="286" width="1200" height="54" fill="#060608"/>
   <line x1="0" y1="286" x2="1200" y2="286" stroke="url(#goldLine)" stroke-width="1.2"/>
-  <!-- Shimmer pulse along horizon -->
   <rect class="sweep" x="0" y="285.2" width="220" height="1.8" fill="url(#sweepGrad)"/>
-  <line x1="0" y1="264" x2="1200" y2="264" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1"/>
-  <g stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1">
-    <line x1="120" y1="264" x2="120" y2="286"/>
-    <line x1="280" y1="264" x2="280" y2="286"/>
-    <line x1="440" y1="264" x2="440" y2="286"/>
-    <line x1="600" y1="264" x2="600" y2="286"/>
-    <line x1="760" y1="264" x2="760" y2="286"/>
-    <line x1="920" y1="264" x2="920" y2="286"/>
-    <line x1="1080" y1="264" x2="1080" y2="286"/>
+  <line x1="0" y1="264" x2="1200" y2="264" stroke="#D4AF37" stroke-opacity="0.24" stroke-width="1"/>
+
+  <!-- Anime Developer Coding at Desk (Right Side) -->
+  <g transform="translate(760, 122)">
+    <!-- Soft Gold Screen Aura -->
+    <circle class="screen-glow" cx="46" cy="112" r="78" fill="url(#screenAura)"/>
+
+    <!-- Sleek Desk Surface -->
+    <rect x="-18" y="138" width="150" height="6" rx="2" fill="#0F0F15" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="4" y1="144" x2="4" y2="164" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.5"/>
+    <line x1="110" y1="144" x2="110" y2="164" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.5"/>
+
+    <!-- Open Laptop / Monitor angled toward developer -->
+    <polygon points="10,138 56,138 48,132 18,132" fill="#15151E" stroke="#D4AF37" stroke-opacity="0.6" stroke-width="1"/>
+    <polygon points="16,132 28,92 34,92 22,132" fill="#111118" stroke="#D4AF37" stroke-opacity="0.75" stroke-width="1.1"/>
+    <!-- Glowing code lines on screen -->
+    <g class="screen-glow" stroke="#F3E5AB" stroke-linecap="round">
+      <line x1="25" y1="100" x2="31" y2="100" stroke-width="1.2"/>
+      <line x1="23" y1="107" x2="30" y2="107" stroke-width="1.2"/>
+      <line x1="21" y1="114" x2="28" y2="114" stroke-width="1.2"/>
+    </g>
+
+    <!-- Developer Silhouette Seated & Typing -->
+    <!-- Chair back -->
+    <path d="M138 78 L146 158 L134 158 L128 84 Z" fill="#0A0A0E" stroke="#D4AF37" stroke-opacity="0.25" stroke-width="0.9"/>
+    <!-- Torso & Hooded / Windswept Anime Head leaning slightly forward -->
+    <path d="M108 24
+             C118 24 126 33 126 44
+             C126 52 122 59 116 64
+             L132 84
+             L136 164
+             L78 164
+             L82 118
+             L60 116
+             L62 104
+             L84 96
+             L94 64
+             C89 58 86 49 88 40
+             C82 42 77 39 74 35
+             C81 33 86 29 90 25
+             C96 20 102 21 108 24 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1.1"/>
+    <!-- Typing Forearm & Hand reaching to keyboard -->
+    <path class="hand-type" d="M84 102 L50 130 L42 134 L56 135 L88 112 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.65" stroke-width="1"/>
   </g>
 
-  <!-- Minimalist Anime Developer Silhouette -->
-  <g transform="translate(790, 128)">
-    <path d="M84 18 C96 20 104 32 102 45 C100 54 93 60 93 60 L118 82 L126 158 L46 158 L54 88 L36 108 L26 102 L48 68 L62 56 C58 46 60 32 68 24 C73 19 78 17 84 18 Z" fill="#D4AF37" opacity="0.12" transform="translate(-2, -1)"/>
-    <path d="M84 18
-             C94 18 102 27 102 38
-             C102 46 98 53 93 58
-             L100 66
-             L122 86
-             L132 158
-             L44 158
-             L54 90
-             L32 114
-             L22 106
-             L48 68
-             L64 56
-             C60 49 58 40 60 32
-             C54 34 48 31 46 27
-             C53 26 58 23 62 19
-             C68 14 76 14 84 18 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1"/>
-    <path class="coat-tail" d="M122 110 C138 124 148 142 154 158 L126 158 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.35" stroke-width="0.9"/>
-    <polygon points="10,126 42,126 48,136 4,136" fill="#121218" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9"/>
-    <line class="term-glow" x1="12" y1="120" x2="36" y2="120" stroke="#F3E5AB" stroke-width="1.4"/>
+  <!-- Floating Animated Gold Code Snippets Above Laptop -->
+  <g class="code-float-1" stroke="#D4AF37" stroke-linecap="round">
+    <line x1="742" y1="154" x2="778" y2="154" stroke-width="1.6"/>
+    <line x1="754" y1="164" x2="784" y2="164" stroke-width="1.1" stroke-opacity="0.7"/>
+    <circle cx="734" cy="154" r="1.8" fill="#F3E5AB"/>
   </g>
-
-  <!-- Floating Gold Code / Data Motifs -->
-  <g class="code-float" stroke="#D4AF37" stroke-linecap="round">
-    <line x1="740" y1="158" x2="774" y2="158" stroke-width="1.5" opacity="0.55"/>
-    <line x1="752" y1="168" x2="780" y2="168" stroke-width="1" opacity="0.4"/>
-    <line x1="734" y1="178" x2="762" y2="178" stroke-width="1" opacity="0.45"/>
-    <circle cx="726" cy="178" r="1.6" fill="#F3E5AB" opacity="0.75"/>
-    <circle cx="732" cy="158" r="1.6" fill="#D4AF37" opacity="0.75"/>
+  <g class="code-float-2" stroke="#D4AF37" stroke-linecap="round">
+    <line x1="726" y1="178" x2="764" y2="178" stroke-width="1.3" stroke-opacity="0.85"/>
+    <line x1="738" y1="188" x2="768" y2="188" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="718" cy="178" r="1.6" fill="#D4AF37"/>
   </g>
 </svg>

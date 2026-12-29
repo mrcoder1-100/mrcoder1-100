@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Minimal black and gold anime-inspired developer banner">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050507"/>
+      <stop offset="60%" stop-color="#0B0B10"/>
+      <stop offset="100%" stop-color="#131118"/>
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#D4AF37" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#F3E5AB" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#D4AF37" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="goldVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7E7B4"/>
+      <stop offset="55%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7820"/>
+    </linearGradient>
+
+    <linearGradient id="mistGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Obsidian Sky -->
+  <rect width="1200" height="340" rx="12" fill="url(#skyGrad)"/>
+
+  <!-- Subtle Geometric Grid / Celestial Lines -->
+  <g stroke="#D4AF37" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+    <line x1="220" y1="0" x2="220" y2="340"/>
+    <line x1="980" y1="0" x2="980" y2="340"/>
+    <circle cx="340" cy="145" r="140" fill="none"/>
+    <circle cx="340" cy="145" r="185" fill="none" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- Stars -->
+  <g fill="#F3E5AB">
+    <circle cx="95" cy="58" r="1.2" opacity="0.55"/>
+    <circle cx="168" cy="102" r="0.9" opacity="0.35"/>
+    <circle cx="245" cy="44" r="1.4" opacity="0.65"/>
+    <circle cx="455" cy="64" r="1.1" opacity="0.45"/>
+    <circle cx="540" cy="112" r="0.8" opacity="0.35"/>
+    <circle cx="628" cy="48" r="1.3" opacity="0.6"/>
+    <circle cx="710" cy="88" r="1" opacity="0.4"/>
+    <circle cx="845" cy="52" r="1.5" opacity="0.7"/>
+    <circle cx="920" cy="118" r="0.9" opacity="0.35"/>
+    <circle cx="1045" cy="66" r="1.2" opacity="0.55"/>
+    <circle cx="1125" cy="96" r="1" opacity="0.4"/>
+    <!-- Four-point anime star sparkles -->
+    <path d="M512 42 L514 48 L520 50 L514 52 L512 58 L510 52 L504 50 L510 48 Z" opacity="0.75"/>
+    <path d="M140 165 L141.5 169.5 L146 171 L141.5 172.5 L140 177 L138.5 172.5 L134 171 L138.5 169.5 Z" opacity="0.55"/>
+    <path d="M1018 135 L1019.5 139.5 L1024 141 L1019.5 142.5 L1018 147 L1016.5 142.5 L1012 141 L1016.5 139.5 Z" opacity="0.6"/>
+  </g>
+
+  <!-- Luminous Gold Moon -->
+  <circle cx="340" cy="145" r="135" fill="url(#moonGlow)"/>
+  <circle cx="340" cy="145" r="56" fill="url(#moonGrad)"/>
+  <!-- Crescent shadow overlay -->
+  <circle cx="358" cy="136" r="50" fill="#07070A"/>
+
+  <!-- Subtle Horizon Mist -->
+  <rect x="0" y="210" width="1200" height="80" fill="url(#mistGrad)"/>
+
+  <!-- Distant Anime City Skyline -->
+  <g fill="#0D0D12" stroke="#D4AF37" stroke-opacity="0.14" stroke-width="0.8">
+    <rect x="40" y="218" width="38" height="82"/>
+    <rect x="82" y="198" width="46" height="102"/>
+    <rect x="134" y="226" width="32" height="74"/>
+    <rect x="172" y="186" width="52" height="114"/>
+    <rect x="230" y="214" width="36" height="86"/>
+    <rect x="450" y="224" width="42" height="76"/>
+    <rect x="498" y="202" width="56" height="98"/>
+    <rect x="560" y="230" width="34" height="70"/>
+    <rect x="602" y="194" width="48" height="106"/>
+    <rect x="656" y="218" width="40" height="82"/>
+    <rect x="1030" y="204" width="44" height="96"/>
+    <rect x="1080" y="222" width="36" height="78"/>
+    <rect x="1122" y="190" width="48" height="110"/>
+  </g>
+
+  <!-- Tiny Gold City Window Glints -->
+  <g fill="#D4AF37" opacity="0.45">
+    <rect x="96" y="212" width="4" height="2"/>
+    <rect x="106" y="220" width="4" height="2"/>
+    <rect x="188" y="202" width="5" height="2"/>
+    <rect x="202" y="214" width="5" height="2"/>
+    <rect x="516" y="218" width="4" height="2"/>
+    <rect x="528" y="226" width="4" height="2"/>
+    <rect x="618" y="208" width="5" height="2"/>
+    <rect x="1046" y="220" width="4" height="2"/>
+    <rect x="1138" y="206" width="5" height="2"/>
+  </g>
+
+  <!-- Minimalist Anime Rooftop / Balcony Foreground -->
+  <rect x="0" y="286" width="1200" height="54" fill="#060608"/>
+  <line x1="0" y1="286" x2="1200" y2="286" stroke="url(#goldLine)" stroke-width="1.2"/>
+  <!-- Railing -->
+  <line x1="0" y1="264" x2="1200" y2="264" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1"/>
+  <g stroke="#D4AF37" stroke-opacity="0.18" stroke-width="1">
+    <line x1="120" y1="264" x2="120" y2="286"/>
+    <line x1="280" y1="264" x2="280" y2="286"/>
+    <line x1="440" y1="264" x2="440" y2="286"/>
+    <line x1="600" y1="264" x2="600" y2="286"/>
+    <line x1="760" y1="264" x2="760" y2="286"/>
+    <line x1="920" y1="264" x2="920" y2="286"/>
+    <line x1="1080" y1="264" x2="1080" y2="286"/>
+  </g>
+
+  <!-- Minimalist Anime Developer Silhouette (Right-Center, looking toward moon) -->
+  <g transform="translate(790, 128)">
+    <!-- Subtle gold rim-light aura behind silhouette -->
+    <path d="M84 18 C96 20 104 32 102 45 C100 54 93 60 93 60 L118 82 L126 158 L46 158 L54 88 L36 108 L26 102 L48 68 L62 56 C58 46 60 32 68 24 C73 19 78 17 84 18 Z" fill="#D4AF37" opacity="0.12" transform="translate(-2, -1)"/>
+    <!-- Main Silhouette: windswept anime hair, high collar coat -->
+    <path d="M84 18
+             C94 18 102 27 102 38
+             C102 46 98 53 93 58
+             L100 66
+             L122 86
+             L132 158
+             L44 158
+             L54 90
+             L32 114
+             L22 106
+             L48 68
+             L64 56
+             C60 49 58 40 60 32
+             C54 34 48 31 46 27
+             C53 26 58 23 62 19
+             C68 14 76 14 84 18 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1"/>
+    <!-- Windswept coat tail -->
+    <path d="M122 110 C138 124 148 142 154 158 L126 158 Z" fill="#09090C" stroke="#D4AF37" stroke-opacity="0.3" stroke-width="0.9"/>
+    <!-- Minimalist sleek laptop / terminal glow on railing -->
+    <polygon points="10,126 42,126 48,136 4,136" fill="#121218" stroke="#D4AF37" stroke-opacity="0.5" stroke-width="0.9"/>
+    <line x1="12" y1="120" x2="36" y2="120" stroke="#F3E5AB" stroke-opacity="0.6" stroke-width="1.2"/>
+  </g>
+
+  <!-- Subtle Floating Gold Code / Data Motifs -->
+  <g stroke="#D4AF37" stroke-linecap="round" opacity="0.35">
+    <line x1="740" y1="158" x2="774" y2="158" stroke-width="1.5"/>
+    <line x1="752" y1="168" x2="780" y2="168" stroke-width="1"/>
+    <line x1="734" y1="178" x2="762" y2="178" stroke-width="1"/>
+    <circle cx="726" cy="178" r="1.5" fill="#F3E5AB"/>
+    <circle cx="732" cy="158" r="1.5" fill="#D4AF37"/>
+  </g>
+</svg>

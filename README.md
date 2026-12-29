@@ -138,18 +138,18 @@ I'm **Sam Abishek** ([`@mrcoder1-100`](https://github.com/mrcoder1-100)), a Full
 
 ## Connect
 
-<!-- Replace the LinkedIn, Email, and Portfolio placeholder URLs with your actual links -->
+<!-- Replace the Portfolio placeholder URL with your actual link -->
 
 <p align="center">
   <a href="https://github.com/mrcoder1-100">
     <img src="https://img.shields.io/badge/GitHub-0B0B0D?style=flat-square&logo=github&logoColor=D4AF37" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/your-linkedin-handle">
+  <a href="https://www.linkedin.com/in/sam-abishek-550b85339">
     <img src="https://img.shields.io/badge/LinkedIn-0B0B0D?style=flat-square&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:samthecoder07@gmail.com">
     <img src="https://img.shields.io/badge/Email-0B0B0D?style=flat-square&logo=gmail&logoColor=D4AF37" alt="Email" />
   </a>
   &nbsp;

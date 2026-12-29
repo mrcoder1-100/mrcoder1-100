@@ -33,10 +33,7 @@ I'm **Sam Abishek** ([`@mrcoder1-100`](https://github.com/mrcoder1-100)), an asp
 
 - **Experience:** Web Development Intern at **Lasak Pvt Limited** — worked on real-world web development tasks.
 - **Track Record:** Built **10+ Flutter applications**, **5+ React Native applications**, and multiple full-stack web platforms.
-- **Achievements:**
-  - **3rd Place (Regional Finals)** &amp; **National Finalist** at the **IBM SkillUp Hackathon** (12,000+ participants).
-  - Shortlisted &amp; participated in **Google Agenthon, Hyderabad** (Guinness World Record event) and **iQOO Buildathon, Chennai**.
-  - **2nd Prize at TCE** (Full Stack Website in 30 minutes) and multiple **1st &amp; 2nd Prizes at SRIET** Project Expo &amp; Innovation events.
+- **Certification:** GUVI Python Certification.
 
 <br />
 
@@ -108,15 +105,14 @@ I'm **Sam Abishek** ([`@mrcoder1-100`](https://github.com/mrcoder1-100)), an asp
 
 <br />
 
-## Featured Projects
+## Achievements
 
-| Project | Description | Repositories |
-| :--- | :--- | :--- |
-| **Sloreca – AI Meeting Hub** | Full-stack AI-powered meeting management platform for scheduling, organizing, and managing meetings efficiently. | [Explore](https://github.com/mrcoder1-100?tab=repositories) |
-| **SpeePay – Payment Assistant** | Multilingual payment assistant (Tamil &amp; English) simplifying financial transactions and payment management. | [Explore](https://github.com/mrcoder1-100?tab=repositories) |
-| **Trava – Travel Partner App** | Travel assistance application helping users plan trips, manage itineraries, and explore travel recommendations. | [Explore](https://github.com/mrcoder1-100?tab=repositories) |
-| **Aram – Education Platform** | Full-stack educational application focused on learning management and student engagement. | [Explore](https://github.com/mrcoder1-100?tab=repositories) |
-| **Shopz – Shopping Platform** | Complete e-commerce platform with product management and user-friendly shopping features. | [Explore](https://github.com/mrcoder1-100?tab=repositories) |
+- **IBM SkillUp Hackathon:** Secured **3rd Place** at the Regional Finals and named **National Finalist** out of **12,000+ registered participants**.
+- **Google Agenthon, Hyderabad:** Shortlisted and participated in a **Guinness World Record** event.
+- **iQOO Buildathon, Chennai:** Shortlisted for the mobile app development buildathon.
+- **TCE:** Secured **2nd Prize** for developing a Full Stack Website within **30 minutes**.
+- **SRIET:** Won **3 First Prizes** and **3 Second Prizes** combined in Project Expo and Paper Presentation events, plus **2nd Prize** in the **SRIET 2025 Innovation Presentation Competition**.
+- **Shortlists:** Selected for **Ideathon Chennai** and the **NIT Trichy Summer Internship Program**.
 
 <br />
 

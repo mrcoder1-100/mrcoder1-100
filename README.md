@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Sam Abishek — Minimal Black and Gold Anime-Inspired Banner" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Sam Abishek — Minimal Black and Gold Anime-Inspired Banner" width="100%" />
 </div>
 
 <br />

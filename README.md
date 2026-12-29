@@ -14,6 +14,12 @@
   Coimbatore, Tamil Nadu, India · B.E. CSE (Third Year) at Jansons Institute of Technology
 </p>
 
+<p align="center">
+  <a href="https://github.com/mrcoder1-100"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/sam-abishek-550b85339"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:samabishek2146@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 <br />
 
 <p align="center">
@@ -138,23 +144,6 @@ I'm **Sam Abishek** ([`@mrcoder1-100`](https://github.com/mrcoder1-100)), an asp
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mrcoder1-100&bg_color=0B0B0D&color=D4AF37&line=D4AF37&point=F3E5AB&area=true&area_color=D4AF37&hide_border=true&title_color=F3E5AB" alt="Sam Abishek's Contribution Activity Graph" width="100%" />
-</p>
-
-<br />
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="85%" />
-</p>
-
-<br />
-
-## Connect
-
-<p align="center">
-  <a href="https://github.com/mrcoder1-100"><img src="https://img.shields.io/badge/GitHub-0B0B0D?style=flat-square&logo=github&logoColor=D4AF37" alt="GitHub" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/sam-abishek-550b85339"><img src="https://img.shields.io/badge/LinkedIn-0B0B0D?style=flat-square&logo=linkedin&logoColor=D4AF37" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:samthecoder07@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B0D?style=flat-square&logo=gmail&logoColor=D4AF37" alt="Email" /></a>&nbsp;
-  <a href="https://your-portfolio.example.com"><img src="https://img.shields.io/badge/Portfolio-0B0B0D?style=flat-square&logo=vercel&logoColor=D4AF37" alt="Portfolio" /></a>
 </p>
 
 <br />
